@@ -20,6 +20,7 @@ export default function LoginPage() {
       // Redirect to dashboard after successful login
       router.push('/dashboard');
     } catch (err) {
+      console.log('API ERROR', err);
       setError('Login failed. Please check your credentials.');
     } finally {
       setIsLoading(false);
